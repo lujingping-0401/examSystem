@@ -1,0 +1,1 @@
+import{i as e}from"./request-D85kstK8.js";function r(t){return e({url:"/api/routinePractice/getRemainderSubjectList",method:"get",params:t})}function c(t){return e({url:"/api/routinePractice/getSubjectList",method:"get",params:t})}export{r as g,c as p};

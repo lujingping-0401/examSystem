@@ -1,0 +1,1 @@
+import{i as e}from"./request-D85kstK8.js";function r(t){return e({url:"/api/routinePractice/getSubjectListByIds",method:"get",params:t,paramsSerializer:{indexes:null},noLoding:!0})}function n(t){return e({url:"/api/subject/getSubjectById",method:"get",params:t,noLoding:!0})}export{n as a,r as g};

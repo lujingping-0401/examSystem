@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="./logo.jpg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>考试系统</title>
+  <!-- 诊断脚本 -->
+  <script>
+    // 记录页面加载时间
+    window.pageLoadStart = Date.now();
+    
+    // 全局错误处理
+    window.addEventListener('error', function(event) {
+      console.error('全局错误:', event);
+      
+      // 如果是资源加载错误
+      if (event.target && (event.target.tagName === 'SCRIPT' || event.target.tagName === 'LINK')) {
+        console.warn('资源加载失败:', event.target.src || event.target.href);
+      }
+    }, true);
+    
+    // 添加导航诊断
+    window.logNavigation = function(from, to, success) {
+      console.log(`导航: ${from} -> ${to} | 状态: ${success ? '成功' : '失败'}`);
+    };
+  </script>
+  <script type="module" crossorigin src="./assets/index-BrtL322p.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-H6f7SKgD.css">
+</head>
+
+<body>
+  <div id="app"></div>
+  <!-- 页面加载完成诊断 -->
+  <script>
+    window.addEventListener('load', function() {
+      const loadTime = Date.now() - window.pageLoadStart;
+      console.log(`页面加载完成，耗时: ${loadTime}ms`);
+    });
+  </script>
+</body>
+
+</html>
